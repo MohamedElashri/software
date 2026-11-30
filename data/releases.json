@@ -709,14 +709,14 @@
     },
     "zirq": {
       "source": "github",
-      "tag": "v0.3.3",
-      "version": "0.3.3",
-      "published": "2026-11-23",
-      "published_at": "2026-11-23T20:57:24Z",
-      "published_label": "Nov 23, 2026",
-      "release_url": "https://github.com/MohamedElashri/zirq/releases/tag/v0.3.3",
+      "tag": "v0.3.4",
+      "version": "0.3.4",
+      "published": "2026-11-30",
+      "published_at": "2026-11-30T16:44:27Z",
+      "published_label": "Nov 30, 2026",
+      "release_url": "https://github.com/MohamedElashri/zirq/releases/tag/v0.3.4",
       "repo_url": "https://github.com/MohamedElashri/zirq",
-      "checksums_url": "https://github.com/MohamedElashri/zirq/releases/download/v0.3.3/SHA256SUMS",
+      "checksums_url": "https://github.com/MohamedElashri/zirq/releases/download/v0.3.4/SHA256SUMS",
       "assets": [
         {
           "os": "macos",
@@ -728,10 +728,10 @@
           "kind_label": "Archive (.zip)",
           "kind_short": ".zip",
           "name": "Zirq-arm64.zip",
-          "url": "https://github.com/MohamedElashri/zirq/releases/download/v0.3.3/Zirq-arm64.zip",
-          "size": 78566978,
-          "size_label": "78.6 MB",
-          "sha256": "9183062e1016ddfef38d014809a3f961551d3262ed1f141eb83ca9792433f04c",
+          "url": "https://github.com/MohamedElashri/zirq/releases/download/v0.3.4/Zirq-arm64.zip",
+          "size": 81422773,
+          "size_label": "81.4 MB",
+          "sha256": "c6064681253adadade626158da457f9572a0a1b9a2824784d005b50d58a663e4",
           "primary": true
         }
       ]

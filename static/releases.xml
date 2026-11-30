@@ -5,8 +5,17 @@
   <link rel="self" type="application/atom+xml" href="https://melashri.net/software/releases.xml"/>
   <link rel="alternate" type="text/html" href="https://melashri.net/software/"/>
   <id>https://melashri.net/software/</id>
-  <updated>2026-11-29T15:21:07Z</updated>
+  <updated>2026-11-30T16:44:27Z</updated>
   <author><name>Mohamed Elashri</name></author>
+  <entry>
+    <title>Zirq 0.3.4</title>
+    <link rel="alternate" type="text/html" href="https://melashri.net/software/zirq/"/>
+    <link rel="related" type="text/html" href="https://github.com/MohamedElashri/zirq/releases/tag/v0.3.4"/>
+    <id>tag:melashri.net,2026:software/zirq/0.3.4</id>
+    <published>2026-11-30T16:44:27Z</published>
+    <updated>2026-11-30T16:44:27Z</updated>
+    <summary>A Metal-accelerated terminal for Apple Silicon with bidirectional Arabic, Persian and Hebrew.</summary>
+  </entry>
   <entry>
     <title>Snippy 2.2.7</title>
     <link rel="alternate" type="text/html" href="https://melashri.net/software/snippy/"/>
@@ -60,15 +69,6 @@
     <published>2026-11-27T15:01:32Z</published>
     <updated>2026-11-27T15:01:32Z</updated>
     <summary>Native code review for macOS and Linux.</summary>
-  </entry>
-  <entry>
-    <title>Zirq 0.3.3</title>
-    <link rel="alternate" type="text/html" href="https://melashri.net/software/zirq/"/>
-    <link rel="related" type="text/html" href="https://github.com/MohamedElashri/zirq/releases/tag/v0.3.3"/>
-    <id>tag:melashri.net,2026:software/zirq/0.3.3</id>
-    <published>2026-11-23T20:57:24Z</published>
-    <updated>2026-11-23T20:57:24Z</updated>
-    <summary>A Metal-accelerated terminal for Apple Silicon with bidirectional Arabic, Persian and Hebrew.</summary>
   </entry>
   <entry>
     <title>Ternway 0.5.4</title>
