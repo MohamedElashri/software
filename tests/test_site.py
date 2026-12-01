@@ -87,6 +87,15 @@ class BuildTest(unittest.TestCase):
                 for method in project.get("install", []):
                     self.assertIn(method["label"], html)
 
+    def test_hdiff_uses_themed_screenshots(self):
+        for page in ("index.html", "hdiff/index.html"):
+            html = (PUBLIC / page).read_text()
+            for theme in ("light", "dark"):
+                with self.subTest(page=page, theme=theme):
+                    self.assertRegex(
+                        html, rf'<picture class="?only-{theme}"?>\s*<source[^>]*hdiff-{theme}-\d+\.avif',
+                    )
+
     def test_no_third_party_assets(self):
         # Anything the browser loads: scripts, images, and stylesheet/icon/preload links.
         # The only exception is the self-hosted Umami configured in config.toml.
