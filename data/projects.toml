@@ -178,6 +178,47 @@ asset = [
 ]
 
 [[project]]
+id = "hdiff"
+name = "hdiff"
+section = "apps"
+repo = "MohamedElashri/hdiff"
+license_path = "blob/main/LICENCE.md"
+tagline = "Visual diffs for text, images and folders, with three-way merge tools."
+screenshot = "hdiff"
+platforms = ["macos", "linux"]
+checksums = '^SHA256SUMS$'
+install = [
+  { label = "Script", cmd = "curl -fsSL https://raw.githubusercontent.com/MohamedElashri/hdiff/main/install.sh | sh" },
+]
+asset = [
+  { os = "macos", arch = "arm64", kind = "dmg", match = '^hdiff-macos-arm64\.dmg$' },
+  { os = "macos", arch = "arm64", kind = "zip", match = '^hdiff-macos-arm64\.zip$' },
+  { os = "linux", arch = "x64", kind = "appimage", match = '^hdiff-linux-x86_64\.AppImage$' },
+  { os = "linux", arch = "x64", kind = "deb", match = '^hdiff-linux-x86_64\.deb$' },
+  { os = "linux", arch = "x64", kind = "rpm", match = '^hdiff-linux-x86_64\.rpm$' },
+  { os = "linux", arch = "x64", kind = "tar.gz", match = '^hdiff-linux-x86_64\.tar\.gz$' },
+]
+
+[[project]]
+id = "marktub"
+name = "Marktub"
+section = "apps"
+repo = "MohamedElashri/marktub"
+license_path = "blob/main/LICENSE"
+tagline = "Read, write and review technical Markdown offline."
+screenshot = "marktub"
+platforms = ["macos", "linux"]
+checksums = '^SHA256SUMS$'
+install = [
+  { label = "Script", cmd = "curl -fsSL https://raw.githubusercontent.com/MohamedElashri/marktub/main/scripts/install.sh | bash" },
+]
+asset = [
+  { os = "macos", arch = "universal", kind = "dmg", match = '^Marktub_.+_universal\.dmg$' },
+  { os = "linux", arch = "x64", kind = "deb", match = '^Marktub_.+_amd64\.deb$' },
+  { os = "linux", arch = "x64", kind = "rpm", match = '^Marktub_.+_x86_64\.rpm$' },
+]
+
+[[project]]
 id = "snipo"
 name = "Snipo"
 section = "apps"
