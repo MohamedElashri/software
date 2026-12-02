@@ -79,14 +79,14 @@
     },
     "ternway": {
       "source": "github",
-      "tag": "v0.6.2",
-      "version": "0.6.2",
+      "tag": "v0.6.3",
+      "version": "0.6.3",
       "published": "2026-12-02",
-      "published_at": "2026-12-02T01:02:44Z",
+      "published_at": "2026-12-02T16:31:40Z",
       "published_label": "Dec 2, 2026",
-      "release_url": "https://github.com/MohamedElashri/ternway/releases/tag/v0.6.2",
+      "release_url": "https://github.com/MohamedElashri/ternway/releases/tag/v0.6.3",
       "repo_url": "https://github.com/MohamedElashri/ternway",
-      "checksums_url": "https://github.com/MohamedElashri/ternway/releases/download/v0.6.2/SHA256SUMS.txt",
+      "checksums_url": "https://github.com/MohamedElashri/ternway/releases/download/v0.6.3/SHA256SUMS.txt",
       "assets": [
         {
           "os": "macos",
@@ -97,11 +97,11 @@
           "arch_label": "Apple silicon",
           "kind_label": "Disk image (.dmg)",
           "kind_short": ".dmg",
-          "name": "ternway-v0.6.2-darwin-aarch64-dmg.dmg",
-          "url": "https://github.com/MohamedElashri/ternway/releases/download/v0.6.2/ternway-v0.6.2-darwin-aarch64-dmg.dmg",
-          "size": 7367345,
+          "name": "ternway-v0.6.3-darwin-aarch64-dmg.dmg",
+          "url": "https://github.com/MohamedElashri/ternway/releases/download/v0.6.3/ternway-v0.6.3-darwin-aarch64-dmg.dmg",
+          "size": 7368508,
           "size_label": "7.4 MB",
-          "sha256": "fa45f0efbe7780b638b441094f66e2eee678189ecfc965ed479916504386eba4",
+          "sha256": "8d52e35151ecf60d42f379577e6ac189130187a7ba8734b61130b8f400137478",
           "primary": true
         },
         {
@@ -113,11 +113,11 @@
           "arch_label": "Intel",
           "kind_label": "Disk image (.dmg)",
           "kind_short": ".dmg",
-          "name": "ternway-v0.6.2-darwin-x64-dmg.dmg",
-          "url": "https://github.com/MohamedElashri/ternway/releases/download/v0.6.2/ternway-v0.6.2-darwin-x64-dmg.dmg",
-          "size": 7469231,
+          "name": "ternway-v0.6.3-darwin-x64-dmg.dmg",
+          "url": "https://github.com/MohamedElashri/ternway/releases/download/v0.6.3/ternway-v0.6.3-darwin-x64-dmg.dmg",
+          "size": 7470684,
           "size_label": "7.5 MB",
-          "sha256": "fd7e15a1c8d2795213840c93a44a75092f4fb67df9406da2d7a0553d0fee950e",
+          "sha256": "6ac4cc61809b25ece46717a697cf0917a950cc1f407e1f6a302032b2550491ad",
           "primary": false
         },
         {
@@ -129,11 +129,11 @@
           "arch_label": "x64",
           "kind_label": "AppImage",
           "kind_short": "AppImage",
-          "name": "ternway-v0.6.2-linux-amd64-appimage.AppImage",
-          "url": "https://github.com/MohamedElashri/ternway/releases/download/v0.6.2/ternway-v0.6.2-linux-amd64-appimage.AppImage",
-          "size": 86350328,
+          "name": "ternway-v0.6.3-linux-amd64-appimage.AppImage",
+          "url": "https://github.com/MohamedElashri/ternway/releases/download/v0.6.3/ternway-v0.6.3-linux-amd64-appimage.AppImage",
+          "size": 86354424,
           "size_label": "86.4 MB",
-          "sha256": "af1d078143084715946e463297d9c763d6887611f9b50f607bcef43f92c77ce1",
+          "sha256": "ab706769d006b3c0901e6ef34b44aadc90d0003a503b12dd676c039420ae9768",
           "primary": true
         },
         {
@@ -145,11 +145,11 @@
           "arch_label": "ARM64",
           "kind_label": "AppImage",
           "kind_short": "AppImage",
-          "name": "ternway-v0.6.2-linux-aarch64-appimage.AppImage",
-          "url": "https://github.com/MohamedElashri/ternway/releases/download/v0.6.2/ternway-v0.6.2-linux-aarch64-appimage.AppImage",
+          "name": "ternway-v0.6.3-linux-aarch64-appimage.AppImage",
+          "url": "https://github.com/MohamedElashri/ternway/releases/download/v0.6.3/ternway-v0.6.3-linux-aarch64-appimage.AppImage",
           "size": 84855304,
           "size_label": "84.9 MB",
-          "sha256": "34a29daee0c90650f14bc44d2f4e31f53ab230026c2804fa706a7a062e5660ab",
+          "sha256": "4b7b1b2b071c3b57071c1c5b512f89cd80a419ec483f95f91f0f907f0fdea3ae",
           "primary": false
         },
         {
@@ -161,11 +161,11 @@
           "arch_label": "x64",
           "kind_label": "Debian package (.deb)",
           "kind_short": ".deb",
-          "name": "ternway-v0.6.2-linux-amd64-deb.deb",
-          "url": "https://github.com/MohamedElashri/ternway/releases/download/v0.6.2/ternway-v0.6.2-linux-amd64-deb.deb",
-          "size": 8610614,
+          "name": "ternway-v0.6.3-linux-amd64-deb.deb",
+          "url": "https://github.com/MohamedElashri/ternway/releases/download/v0.6.3/ternway-v0.6.3-linux-amd64-deb.deb",
+          "size": 8614558,
           "size_label": "8.6 MB",
-          "sha256": "f73403ff805acdb7fafda501fee6555c963c5b135fbb80163441ca4d856d2c44",
+          "sha256": "4df6d4555c8628afe5306eab5c6738ac13acd575a3e94dbe5eda9edd0ba4d888",
           "primary": false
         },
         {
@@ -177,11 +177,11 @@
           "arch_label": "ARM64",
           "kind_label": "Debian package (.deb)",
           "kind_short": ".deb",
-          "name": "ternway-v0.6.2-linux-arm64-deb.deb",
-          "url": "https://github.com/MohamedElashri/ternway/releases/download/v0.6.2/ternway-v0.6.2-linux-arm64-deb.deb",
-          "size": 8947500,
-          "size_label": "8.9 MB",
-          "sha256": "470eb26989e539111de831ccf167e40d8d68d4fc9cadfecd4f830ca54373bdf9",
+          "name": "ternway-v0.6.3-linux-arm64-deb.deb",
+          "url": "https://github.com/MohamedElashri/ternway/releases/download/v0.6.3/ternway-v0.6.3-linux-arm64-deb.deb",
+          "size": 8950100,
+          "size_label": "9.0 MB",
+          "sha256": "b3c56bf053ef8348c48ea8eaae37228308346ac84edf28e07a9c55e10380d586",
           "primary": false
         },
         {
@@ -193,11 +193,11 @@
           "arch_label": "x64",
           "kind_label": "RPM package (.rpm)",
           "kind_short": ".rpm",
-          "name": "ternway-v0.6.2-linux-x86_64-rpm.rpm",
-          "url": "https://github.com/MohamedElashri/ternway/releases/download/v0.6.2/ternway-v0.6.2-linux-x86_64-rpm.rpm",
-          "size": 8611501,
+          "name": "ternway-v0.6.3-linux-x86_64-rpm.rpm",
+          "url": "https://github.com/MohamedElashri/ternway/releases/download/v0.6.3/ternway-v0.6.3-linux-x86_64-rpm.rpm",
+          "size": 8615460,
           "size_label": "8.6 MB",
-          "sha256": "fcd69f8a9ce9e1d63806bfddf58080daed1bd50cbaccba1972d910f1d8fba427",
+          "sha256": "ea6c1b4fc51cf63cd943ea4b7e878eab2d9927bc8060d78b87fa334bd0c1626e",
           "primary": false
         },
         {
@@ -209,11 +209,11 @@
           "arch_label": "ARM64",
           "kind_label": "RPM package (.rpm)",
           "kind_short": ".rpm",
-          "name": "ternway-v0.6.2-linux-aarch64-rpm.rpm",
-          "url": "https://github.com/MohamedElashri/ternway/releases/download/v0.6.2/ternway-v0.6.2-linux-aarch64-rpm.rpm",
-          "size": 8945221,
-          "size_label": "8.9 MB",
-          "sha256": "b2fbecab7e800fadb86976d2480bd76c941f0f84a5e3517a62193f2016a06abc",
+          "name": "ternway-v0.6.3-linux-aarch64-rpm.rpm",
+          "url": "https://github.com/MohamedElashri/ternway/releases/download/v0.6.3/ternway-v0.6.3-linux-aarch64-rpm.rpm",
+          "size": 8952542,
+          "size_label": "9.0 MB",
+          "sha256": "57681431b5c3b2650739edb77638846a42005615f27e37779377a5320fcadc43",
           "primary": false
         }
       ]

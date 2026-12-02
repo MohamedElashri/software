@@ -5,8 +5,17 @@
   <link rel="self" type="application/atom+xml" href="https://melashri.net/software/releases.xml"/>
   <link rel="alternate" type="text/html" href="https://melashri.net/software/"/>
   <id>https://melashri.net/software/</id>
-  <updated>2026-12-02T02:17:14Z</updated>
+  <updated>2026-12-02T16:31:40Z</updated>
   <author><name>Mohamed Elashri</name></author>
+  <entry>
+    <title>Ternway 0.6.3</title>
+    <link rel="alternate" type="text/html" href="https://melashri.net/software/ternway/"/>
+    <link rel="related" type="text/html" href="https://github.com/MohamedElashri/ternway/releases/tag/v0.6.3"/>
+    <id>tag:melashri.net,2026:software/ternway/0.6.3</id>
+    <published>2026-12-02T16:31:40Z</published>
+    <updated>2026-12-02T16:31:40Z</updated>
+    <summary>A desktop terminal for local shells and agentless Linux server management over SSH.</summary>
+  </entry>
   <entry>
     <title>DevTab 1.4.3</title>
     <link rel="alternate" type="text/html" href="https://melashri.net/software/devtab/"/>
@@ -15,15 +24,6 @@
     <published>2026-12-02T02:17:14Z</published>
     <updated>2026-12-02T02:17:14Z</updated>
     <summary>Developer news on every new tab.</summary>
-  </entry>
-  <entry>
-    <title>Ternway 0.6.2</title>
-    <link rel="alternate" type="text/html" href="https://melashri.net/software/ternway/"/>
-    <link rel="related" type="text/html" href="https://github.com/MohamedElashri/ternway/releases/tag/v0.6.2"/>
-    <id>tag:melashri.net,2026:software/ternway/0.6.2</id>
-    <published>2026-12-02T01:02:44Z</published>
-    <updated>2026-12-02T01:02:44Z</updated>
-    <summary>A desktop terminal for local shells and agentless Linux server management over SSH.</summary>
   </entry>
   <entry>
     <title>hdiff 0.1.2</title>
