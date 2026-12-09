@@ -1366,15 +1366,15 @@
     },
     "nida": {
       "source": "github",
-      "tag": "v0.8.6",
-      "version": "0.8.6",
-      "published": "2026-12-04",
-      "published_at": "2026-12-04T23:25:10Z",
-      "published_label": "Dec 4, 2026",
-      "release_url": "https://github.com/MohamedElashri/nida/releases/tag/v0.8.6",
+      "tag": "v0.8.7",
+      "version": "0.8.7",
+      "published": "2026-12-09",
+      "published_at": "2026-12-09T01:27:04Z",
+      "published_label": "Dec 9, 2026",
+      "release_url": "https://github.com/MohamedElashri/nida/releases/tag/v0.8.7",
       "repo_url": "https://github.com/MohamedElashri/nida",
       "license": "MIT",
-      "checksums_url": "https://github.com/MohamedElashri/nida/releases/download/v0.8.6/checksums.txt",
+      "checksums_url": "https://github.com/MohamedElashri/nida/releases/download/v0.8.7/checksums.txt",
       "assets": [
         {
           "os": "macos",
@@ -1385,11 +1385,11 @@
           "arch_label": "Apple silicon",
           "kind_label": "Archive (.tar.gz)",
           "kind_short": ".tar.gz",
-          "name": "nida_0.8.6_darwin_arm64.tar.gz",
-          "url": "https://github.com/MohamedElashri/nida/releases/download/v0.8.6/nida_0.8.6_darwin_arm64.tar.gz",
-          "size": 9125853,
-          "size_label": "9.1 MB",
-          "sha256": "c3501af5b8cacb3c27a1091561d490a9d7a9b26cb6b92f57accc3740eea7e1c7",
+          "name": "nida_0.8.7_darwin_arm64.tar.gz",
+          "url": "https://github.com/MohamedElashri/nida/releases/download/v0.8.7/nida_0.8.7_darwin_arm64.tar.gz",
+          "size": 9167075,
+          "size_label": "9.2 MB",
+          "sha256": "c84470ddef7455d0c7222960a1ad6cc649b6a9c985ed56b02476d75d6af9d096",
           "primary": true
         },
         {
@@ -1401,11 +1401,11 @@
           "arch_label": "Intel",
           "kind_label": "Archive (.tar.gz)",
           "kind_short": ".tar.gz",
-          "name": "nida_0.8.6_darwin_x86_64.tar.gz",
-          "url": "https://github.com/MohamedElashri/nida/releases/download/v0.8.6/nida_0.8.6_darwin_x86_64.tar.gz",
-          "size": 9800723,
+          "name": "nida_0.8.7_darwin_x86_64.tar.gz",
+          "url": "https://github.com/MohamedElashri/nida/releases/download/v0.8.7/nida_0.8.7_darwin_x86_64.tar.gz",
+          "size": 9849562,
           "size_label": "9.8 MB",
-          "sha256": "bad9d574bf0f0a6b491472393af597670d502a0f6a86165025eb3ff8c7f57ebe",
+          "sha256": "9925e6720f28a2ff019e17cfbb106a448ced12e4d3c1fdf8df04de6cb4ac11af",
           "primary": false
         },
         {
@@ -1417,11 +1417,11 @@
           "arch_label": "x64",
           "kind_label": "Archive (.tar.gz)",
           "kind_short": ".tar.gz",
-          "name": "nida_0.8.6_linux_x86_64.tar.gz",
-          "url": "https://github.com/MohamedElashri/nida/releases/download/v0.8.6/nida_0.8.6_linux_x86_64.tar.gz",
-          "size": 9665818,
+          "name": "nida_0.8.7_linux_x86_64.tar.gz",
+          "url": "https://github.com/MohamedElashri/nida/releases/download/v0.8.7/nida_0.8.7_linux_x86_64.tar.gz",
+          "size": 9713473,
           "size_label": "9.7 MB",
-          "sha256": "0235836533442e7cce92cdd26544c2aff0c0668246305c657a4d25ebaa947b67",
+          "sha256": "051d1277a4d9e2d390486a52ac79a8d8d034337b12826c5bb9d22149524d214e",
           "primary": true
         },
         {
@@ -1433,11 +1433,11 @@
           "arch_label": "ARM64",
           "kind_label": "Archive (.tar.gz)",
           "kind_short": ".tar.gz",
-          "name": "nida_0.8.6_linux_arm64.tar.gz",
-          "url": "https://github.com/MohamedElashri/nida/releases/download/v0.8.6/nida_0.8.6_linux_arm64.tar.gz",
-          "size": 8800414,
+          "name": "nida_0.8.7_linux_arm64.tar.gz",
+          "url": "https://github.com/MohamedElashri/nida/releases/download/v0.8.7/nida_0.8.7_linux_arm64.tar.gz",
+          "size": 8839558,
           "size_label": "8.8 MB",
-          "sha256": "e3db368ba9ef208a7dd80237cbfae36f53c2453fb8fbb26ed2722dfdcd40728d",
+          "sha256": "e134a741c68f2a63ba045d4f3115973fbc86944e4a9ad8aa9e74bd17dd3d4ada",
           "primary": false
         },
         {
@@ -1449,11 +1449,11 @@
           "arch_label": "x64",
           "kind_label": "Archive (.zip)",
           "kind_short": ".zip",
-          "name": "nida_0.8.6_windows_x86_64.zip",
-          "url": "https://github.com/MohamedElashri/nida/releases/download/v0.8.6/nida_0.8.6_windows_x86_64.zip",
-          "size": 9869772,
+          "name": "nida_0.8.7_windows_x86_64.zip",
+          "url": "https://github.com/MohamedElashri/nida/releases/download/v0.8.7/nida_0.8.7_windows_x86_64.zip",
+          "size": 9932636,
           "size_label": "9.9 MB",
-          "sha256": "cf8b1eb5d0e0dce9087672cf47984a1b9c718b6e6a9b9dd05fa78c6dfe2acdd4",
+          "sha256": "50c632c18341fcb9c3eb988f51c789fe54104df58581c983bd3be8a515b14b6e",
           "primary": true
         }
       ]
