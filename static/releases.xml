@@ -5,8 +5,17 @@
   <link rel="self" type="application/atom+xml" href="https://melashri.net/software/releases.xml"/>
   <link rel="alternate" type="text/html" href="https://melashri.net/software/"/>
   <id>https://melashri.net/software/</id>
-  <updated>2026-12-09T15:51:41Z</updated>
+  <updated>2026-12-11T23:46:36Z</updated>
   <author><name>Mohamed Elashri</name></author>
+  <entry>
+    <title>Zirq 0.3.6</title>
+    <link rel="alternate" type="text/html" href="https://melashri.net/software/zirq/"/>
+    <link rel="related" type="text/html" href="https://github.com/MohamedElashri/zirq/releases/tag/v0.3.6"/>
+    <id>tag:melashri.net,2026:software/zirq/0.3.6</id>
+    <published>2026-12-11T23:46:36Z</published>
+    <updated>2026-12-11T23:46:36Z</updated>
+    <summary>A Metal-accelerated terminal for Apple Silicon with bidirectional Arabic, Persian and Hebrew.</summary>
+  </entry>
   <entry>
     <title>Nida 0.8.9</title>
     <link rel="alternate" type="text/html" href="https://melashri.net/software/nida/"/>
@@ -87,15 +96,6 @@
     <published>2026-11-30T17:24:27Z</published>
     <updated>2026-11-30T17:24:27Z</updated>
     <summary>Visual diffs for text, images and folders, with three-way merge tools.</summary>
-  </entry>
-  <entry>
-    <title>Zirq 0.3.4</title>
-    <link rel="alternate" type="text/html" href="https://melashri.net/software/zirq/"/>
-    <link rel="related" type="text/html" href="https://github.com/MohamedElashri/zirq/releases/tag/v0.3.4"/>
-    <id>tag:melashri.net,2026:software/zirq/0.3.4</id>
-    <published>2026-11-30T16:44:27Z</published>
-    <updated>2026-11-30T16:44:27Z</updated>
-    <summary>A Metal-accelerated terminal for Apple Silicon with bidirectional Arabic, Persian and Hebrew.</summary>
   </entry>
   <entry>
     <title>mdiff 0.3.4</title>
