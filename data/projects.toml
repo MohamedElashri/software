@@ -84,33 +84,6 @@ asset = [
 ]
 
 [[project]]
-id = "sivro"
-name = "Sivro"
-section = "apps"
-repo = "MohamedElashri/sivro"
-license_path = "blob/main/LICENSE"
-tagline = "A local, read-only explorer for Parquet, CSV, JSON, Excel and SQLite."
-screenshot = "sivro"
-platforms = ["macos", "linux", "windows"]
-checksums = '^SHA256SUMS\.txt$'
-install = [
-  { label = "Script", cmd = "curl -fsSL https://raw.githubusercontent.com/MohamedElashri/sivro/main/scripts/install.sh | sh" },
-]
-asset = [
-  { os = "macos", arch = "universal", kind = "dmg", match = '-darwin-universal-dmg\.dmg$' },
-  { os = "linux", arch = "x64", kind = "appimage", match = '-linux-amd64-appimage\.AppImage$' },
-  { os = "linux", arch = "arm64", kind = "appimage", match = '-linux-aarch64-appimage\.AppImage$' },
-  { os = "linux", arch = "x64", kind = "deb", match = '-linux-amd64-deb\.deb$' },
-  { os = "linux", arch = "arm64", kind = "deb", match = '-linux-arm64-deb\.deb$' },
-  { os = "linux", arch = "x64", kind = "rpm", match = '-linux-x86_64-rpm\.rpm$' },
-  { os = "linux", arch = "arm64", kind = "rpm", match = '-linux-aarch64-rpm\.rpm$' },
-  { os = "windows", arch = "x64", kind = "exe", match = '-windows-x64-nsis-setup\.exe$' },
-  { os = "windows", arch = "arm64", kind = "exe", match = '-windows-arm64-nsis-setup\.exe$' },
-  { os = "windows", arch = "x64", kind = "msi", match = '-windows-x64-msi\.msi$' },
-  { os = "windows", arch = "arm64", kind = "msi", match = '-windows-arm64-msi\.msi$' },
-]
-
-[[project]]
 id = "hession"
 name = "Hession"
 section = "apps"
@@ -197,25 +170,6 @@ asset = [
   { os = "linux", arch = "x64", kind = "deb", match = '^hdiff-linux-x86_64\.deb$' },
   { os = "linux", arch = "x64", kind = "rpm", match = '^hdiff-linux-x86_64\.rpm$' },
   { os = "linux", arch = "x64", kind = "tar.gz", match = '^hdiff-linux-x86_64\.tar\.gz$' },
-]
-
-[[project]]
-id = "marktub"
-name = "Marktub"
-section = "apps"
-repo = "MohamedElashri/marktub"
-license_path = "blob/main/LICENSE"
-tagline = "Read, write and review technical Markdown offline."
-screenshot = "marktub"
-platforms = ["macos", "linux"]
-checksums = '^SHA256SUMS$'
-install = [
-  { label = "Script", cmd = "curl -fsSL https://raw.githubusercontent.com/MohamedElashri/marktub/main/scripts/install.sh | bash" },
-]
-asset = [
-  { os = "macos", arch = "universal", kind = "dmg", match = '^Marktub_.+_universal\.dmg$' },
-  { os = "linux", arch = "x64", kind = "deb", match = '^Marktub_.+_amd64\.deb$' },
-  { os = "linux", arch = "x64", kind = "rpm", match = '^Marktub_.+_x86_64\.rpm$' },
 ]
 
 [[project]]

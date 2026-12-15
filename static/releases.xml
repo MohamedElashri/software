@@ -107,24 +107,6 @@
     <summary>Native code review for macOS and Linux.</summary>
   </entry>
   <entry>
-    <title>Marktub 0.3.7</title>
-    <link rel="alternate" type="text/html" href="https://melashri.net/software/marktub/"/>
-    <link rel="related" type="text/html" href="https://github.com/MohamedElashri/marktub/releases/tag/v0.3.7"/>
-    <id>tag:melashri.net,2026:software/marktub/0.3.7</id>
-    <published>2026-11-24T17:23:53Z</published>
-    <updated>2026-11-24T17:23:53Z</updated>
-    <summary>Read, write and review technical Markdown offline.</summary>
-  </entry>
-  <entry>
-    <title>Sivro 0.1.4</title>
-    <link rel="alternate" type="text/html" href="https://melashri.net/software/sivro/"/>
-    <link rel="related" type="text/html" href="https://github.com/MohamedElashri/sivro/releases/tag/v0.1.4"/>
-    <id>tag:melashri.net,2026:software/sivro/0.1.4</id>
-    <published>2026-11-23T20:33:11Z</published>
-    <updated>2026-11-23T20:33:11Z</updated>
-    <summary>A local, read-only explorer for Parquet, CSV, JSON, Excel and SQLite.</summary>
-  </entry>
-  <entry>
     <title>Sanad 1.1.0</title>
     <link rel="alternate" type="text/html" href="https://melashri.net/software/sanad/"/>
     <link rel="related" type="text/html" href="https://github.com/MohamedElashri/sanad/releases/tag/v1.1.0"/>
