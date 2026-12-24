@@ -21,6 +21,8 @@
   "nida-light": {"widths": [640, 1280, 1440], "width": 1440, "height": 900},
   "sanad-dark": {"widths": [640, 1280, 1408], "width": 1408, "height": 880},
   "sanad-light": {"widths": [640, 1280, 1408], "width": 1408, "height": 880},
+  "shoof-dark": {"widths": [640, 1280, 1600], "width": 1600, "height": 1021},
+  "shoof-light": {"widths": [640, 1280, 1600], "width": 1600, "height": 1021},
   "snipo-dark": {"widths": [640, 1280, 1600], "width": 1600, "height": 1111},
   "snipo-extension-dark": {"widths": [640, 1280, 1600], "width": 1600, "height": 1000},
   "snipo-extension-light": {"widths": [640, 1280, 1600], "width": 1600, "height": 1000},

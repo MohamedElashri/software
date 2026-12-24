@@ -120,7 +120,7 @@ install = [
   { label = "Script", cmd = "curl -fsSL https://raw.githubusercontent.com/MohamedElashri/hedit/main/install.sh | sh" },
 ]
 asset = [
-  { os = "macos", arch = "universal", kind = "zip", match = '-macos-universal\.zip$' },
+  { os = "macos", arch = "arm64", kind = "zip", match = '-macos-aarch64\.zip$' },
   { os = "linux", arch = "x64", kind = "appimage", match = '-linux-x86_64\.AppImage$' },
   { os = "linux", arch = "arm64", kind = "appimage", match = '-linux-aarch64\.AppImage$' },
   { os = "linux", arch = "x64", kind = "deb", match = '-linux-x86_64\.deb$' },
@@ -170,6 +170,21 @@ asset = [
   { os = "linux", arch = "x64", kind = "deb", match = '^hdiff-linux-x86_64\.deb$' },
   { os = "linux", arch = "x64", kind = "rpm", match = '^hdiff-linux-x86_64\.rpm$' },
   { os = "linux", arch = "x64", kind = "tar.gz", match = '^hdiff-linux-x86_64\.tar\.gz$' },
+]
+
+[[project]]
+id = "shoof"
+name = "Shoof"
+section = "apps"
+repo = "MohamedElashri/shoof"
+license_path = "blob/main/LICENSE"
+tagline = "A native Linux desktop frontend for OpenSnitch."
+screenshot = "shoof"
+platforms = ["linux"]
+checksums = '^SHA256SUMS$'
+asset = [
+  { os = "linux", arch = "x64", variant = "Ubuntu 24.04", kind = "deb", match = '^shoof_[\d.]+_amd64\.deb$' },
+  { os = "linux", arch = "x64", variant = "Fedora 44", kind = "rpm", match = '^shoof-[\d.]+-\d+\.fc44\.x86_64\.rpm$' },
 ]
 
 [[project]]
