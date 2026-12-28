@@ -5,15 +5,15 @@
   <link rel="self" type="application/atom+xml" href="https://melashri.net/software/releases.xml"/>
   <link rel="alternate" type="text/html" href="https://melashri.net/software/"/>
   <id>https://melashri.net/software/</id>
-  <updated>2026-12-27T21:13:07Z</updated>
+  <updated>2026-12-28T03:30:00Z</updated>
   <author><name>Mohamed Elashri</name></author>
   <entry>
-    <title>hedit 0.9.1</title>
+    <title>hedit 0.9.2</title>
     <link rel="alternate" type="text/html" href="https://melashri.net/software/hedit/"/>
-    <link rel="related" type="text/html" href="https://github.com/MohamedElashri/hedit/releases/tag/v0.9.1"/>
-    <id>tag:melashri.net,2026:software/hedit/0.9.1</id>
-    <published>2026-12-27T21:13:07Z</published>
-    <updated>2026-12-27T21:13:07Z</updated>
+    <link rel="related" type="text/html" href="https://github.com/MohamedElashri/hedit/releases/tag/v0.9.2"/>
+    <id>tag:melashri.net,2026:software/hedit/0.9.2</id>
+    <published>2026-12-28T03:30:00Z</published>
+    <updated>2026-12-28T03:30:00Z</updated>
     <summary>A text and log editor with durable buffers and CUDA debugging.</summary>
   </entry>
   <entry>
