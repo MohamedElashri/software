@@ -5,8 +5,26 @@
   <link rel="self" type="application/atom+xml" href="https://melashri.net/software/releases.xml"/>
   <link rel="alternate" type="text/html" href="https://melashri.net/software/"/>
   <id>https://melashri.net/software/</id>
-  <updated>2026-12-27T17:55:24Z</updated>
+  <updated>2026-12-27T21:13:07Z</updated>
   <author><name>Mohamed Elashri</name></author>
+  <entry>
+    <title>hedit 0.9.1</title>
+    <link rel="alternate" type="text/html" href="https://melashri.net/software/hedit/"/>
+    <link rel="related" type="text/html" href="https://github.com/MohamedElashri/hedit/releases/tag/v0.9.1"/>
+    <id>tag:melashri.net,2026:software/hedit/0.9.1</id>
+    <published>2026-12-27T21:13:07Z</published>
+    <updated>2026-12-27T21:13:07Z</updated>
+    <summary>A text and log editor with durable buffers and CUDA debugging.</summary>
+  </entry>
+  <entry>
+    <title>Zirq 0.4.0</title>
+    <link rel="alternate" type="text/html" href="https://melashri.net/software/zirq/"/>
+    <link rel="related" type="text/html" href="https://github.com/MohamedElashri/zirq/releases/tag/v0.4.0"/>
+    <id>tag:melashri.net,2026:software/zirq/0.4.0</id>
+    <published>2026-12-27T19:27:35Z</published>
+    <updated>2026-12-27T19:27:35Z</updated>
+    <summary>A Metal-accelerated terminal for Apple Silicon with bidirectional Arabic, Persian and Hebrew.</summary>
+  </entry>
   <entry>
     <title>Hession 0.5.10</title>
     <link rel="alternate" type="text/html" href="https://melashri.net/software/hession/"/>
@@ -15,15 +33,6 @@
     <published>2026-12-27T17:55:24Z</published>
     <updated>2026-12-27T17:55:24Z</updated>
     <summary>A searchable home for coding-agent sessions from this machine and your SSH hosts.</summary>
-  </entry>
-  <entry>
-    <title>hedit 0.9.0</title>
-    <link rel="alternate" type="text/html" href="https://melashri.net/software/hedit/"/>
-    <link rel="related" type="text/html" href="https://github.com/MohamedElashri/hedit/releases/tag/v0.9.0"/>
-    <id>tag:melashri.net,2026:software/hedit/0.9.0</id>
-    <published>2026-12-27T01:16:17Z</published>
-    <updated>2026-12-27T01:16:17Z</updated>
-    <summary>A text and log editor with durable buffers and CUDA debugging.</summary>
   </entry>
   <entry>
     <title>Snippy 2.2.9</title>
@@ -78,15 +87,6 @@
     <published>2026-12-21T14:10:21Z</published>
     <updated>2026-12-21T14:10:21Z</updated>
     <summary>A desktop terminal for local shells and agentless Linux server management over SSH.</summary>
-  </entry>
-  <entry>
-    <title>Zirq 0.3.6</title>
-    <link rel="alternate" type="text/html" href="https://melashri.net/software/zirq/"/>
-    <link rel="related" type="text/html" href="https://github.com/MohamedElashri/zirq/releases/tag/v0.3.6"/>
-    <id>tag:melashri.net,2026:software/zirq/0.3.6</id>
-    <published>2026-12-11T23:46:36Z</published>
-    <updated>2026-12-11T23:46:36Z</updated>
-    <summary>A Metal-accelerated terminal for Apple Silicon with bidirectional Arabic, Persian and Hebrew.</summary>
   </entry>
   <entry>
     <title>DevTab 1.4.3</title>
